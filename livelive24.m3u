@@ -5,13 +5,13 @@ https://livelive24.com/api/sports_data/all_sports.m3u8
 https://livelive24.com/api/sports_data/all_sports.m3u8
 #EXTINF:-1 tvg-id="ZDF HD" tvg-name="ZDF HD" tvg-logo="" group-title="DE",ZDF HD
 https://livelive24.com/api/sports_data/all_sports.m3u8
-#EXTINF:-1 tvg-id="ProSieben" tvg-name="ProSieben" tvg-logo="" group-title="DE",ProSieben
-https://livelive24.com/api/sports_data/all_sports.m3u8
 #EXTINF:-1 tvg-id="RTL" tvg-name="RTL" tvg-logo="" group-title="DE",RTL
 https://livelive24.com/api/sports_data/all_sports.m3u8
 #EXTINF:-1 tvg-id="Sky Sport News" tvg-name="Sky Sport News" tvg-logo="" group-title="DE-SPORT",Sky Sport News
 https://livelive24.com/api/sports_data/all_sports.m3u8
-#EXTINF:-1 tvg-id="Sky Sport Bundesliga 1" tvg-name="Sky Sport Bundesliga 1" tvg-logo="" group-title="DE-SPORT",Sky Sport Bundesliga 1
+#EXTINF:-1 tvg-id="ProSieben" tvg-name="ProSieben" tvg-logo="" group-title="DE",ProSieben
 https://livelive24.com/api/sports_data/all_sports.m3u8
 #EXTINF:-1 tvg-id="DAZN 1 DE" tvg-name="DAZN 1 DE" tvg-logo="" group-title="DE-SPORT",DAZN 1 DE
+https://livelive24.com/api/sports_data/all_sports.m3u8
+#EXTINF:-1 tvg-id="Sky Sport Bundesliga 1" tvg-name="Sky Sport Bundesliga 1" tvg-logo="" group-title="DE-SPORT",Sky Sport Bundesliga 1
 https://livelive24.com/api/sports_data/all_sports.m3u8
